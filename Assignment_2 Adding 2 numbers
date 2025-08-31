@@ -1,1 +1,8 @@
-#include
+#include <stdio.h>
+int main () {
+int a=55 ;
+int b=99 ;
+sum=a+b;
+printf( "sum=%d %d\n", sum);
+return 0;
+}
